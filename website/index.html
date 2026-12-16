@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveEasy - Car Rentals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h2>DriveEasy</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#cars">Cars</a>
+            <a href="#cars">Book Now</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Find & Book Your <span>Perfect Car</span></h1>
+        <p>Premium cars at affordable prices. Easy booking, instant confirmation.</p>
+        <a class="button" href="#cars">Browse Cars</a>
+    </section>
+
+    <section id="cars">
+        <h2>Available Cars</h2>
+        <div class="cars">
+            <div class="card">
+                <h3>Economy Car</h3>
+                <p>Comfortable and affordable</p>
+                <p>₹1,499 / day</p>
+                <button onclick="bookCar('Economy Car')">Book Now</button>
+            </div>
+            <div class="card">
+                <h3>Premium Sedan</h3>
+                <p>Comfort and performance</p>
+                <p>₹2,499 / day</p>
+                <button onclick="bookCar('Premium Sedan')">Book Now</button>
+            </div>
+            <div class="card">
+                <h3>Luxury SUV</h3>
+                <p>Perfect for long journeys</p>
+                <p>₹3,999 / day</p>
+                <button onclick="bookCar('Luxury SUV')">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>DriveEasy | AWS Cloud Hosting Demo</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
