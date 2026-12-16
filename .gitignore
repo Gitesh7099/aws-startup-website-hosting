@@ -1,0 +1,9 @@
+*.pem
+*.key
+.env
+.env.*
+.aws/
+credentials
+credentials.txt
+secrets/
+*.log
